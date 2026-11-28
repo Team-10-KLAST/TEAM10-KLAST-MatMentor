@@ -57,7 +57,7 @@ jobs:
           --coverlet-file-prefix unit-tests
           --coverlet-include "[Domain]*"
           --coverlet-include "[Application]*"
-          --coverlet-exclude-by-file "**/*Endpoint.cs"
+          --coverlet-exclude-by-file "**/*Endpoint*.cs"
 
       # The report steps also run when a test fails, so the coverage
       # report is there when it is needed most. They are skipped if the
